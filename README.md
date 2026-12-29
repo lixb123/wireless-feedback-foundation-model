@@ -26,3 +26,7 @@ The firmware sources require the ESP-IDF toolchain and the board-specific linker
 The published records are derived from the measured and replayed experiments. Raw IQ recordings are not included in this repository. The JSON metadata was sanitized to remove MAC addresses, sequence identifiers, local paths, aligned hashes, and serial details.
 
 No manuscript, author-information file, or submission package is included.
+
+## Licenses
+
+Code in `code/` and `scripts/` is licensed under MIT. The derived data in `data/` and model parameter files in `models/` are licensed under CC BY 4.0. See `LICENSE`, `LICENSE-DATA`, and `LICENSE-MAP.md`.

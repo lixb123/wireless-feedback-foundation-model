@@ -1,1 +1,1 @@
-The repository is public for reproducibility. No reuse license has been assigned in this release because the authors have not specified a code/data license. A license can be added in a later release after author confirmation.
+The repository is public for reproducibility. Code in `code/` and `scripts/` is licensed under the MIT License. Derived data in `data/` and model parameter files in `models/` are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE`, `LICENSE-DATA`, and `LICENSE-MAP.md` for the applicable terms.
